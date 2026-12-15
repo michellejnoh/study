@@ -1,0 +1,15 @@
+{
+  "name": "말랑 study",
+  "short_name": "말랑 study",
+  "description": "공부하기 싫을 때, 너무 피곤할 때, 뭘 해야 할지 모를 때",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f1ed",
+  "theme_color": "#f7f1ed",
+  "lang": "ko",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

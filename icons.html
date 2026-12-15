@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아이콘 시안 · 말랑 study</title>
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Gaegu:wght@700&family=Fraunces:opsz,SOFT,wght@9..144,100,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .sheet{max-width:900px;margin:0 auto;padding:30px 20px 60px}
+  .sheet h1{text-align:center;font-family:var(--hand);font-size:34px;margin:0}
+  .sheet .lead{margin-top:4px}
+  .opts{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;margin-top:26px}
+  .opt{width:250px;padding:22px 20px 24px;background:var(--cream);box-shadow:var(--shadow);text-align:center;
+       border-radius:52px 40px 56px 44px / 44px 54px 40px 50px}
+  .opt:nth-child(2){border-radius:40px 56px 44px 54px / 54px 42px 52px 40px;margin-top:24px}
+  .opt img{width:150px;height:150px;border-radius:34px;box-shadow:0 10px 24px -10px rgba(120,84,76,.5)}
+  .opt h2{font-family:var(--hand);font-size:25px;margin:14px 0 2px}
+  .opt p{margin:0;color:var(--soft-ink);font-size:15px}
+  .sizes{display:flex;gap:12px;justify-content:center;align-items:flex-end;margin-top:14px}
+  .opt .sizes img{box-shadow:none;width:60px;height:60px;border-radius:14px}
+  .opt .sizes img + img{width:32px;height:32px;border-radius:8px}
+  .phone{width:300px;margin:44px auto 0;padding:34px 26px 40px;border-radius:52px;
+         background:radial-gradient(circle at 30% 20%, #efe0da, #cfb3ab);box-shadow:var(--shadow)}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 10px}
+  .app{text-align:center;font-size:11px;color:#fff8f5}
+  .app i{display:block;width:54px;height:54px;margin:0 auto 5px;border-radius:15px;background:rgba(255,255,255,.35)}
+  .app img{width:54px;height:54px;border-radius:15px;display:block;margin:0 auto 5px;box-shadow:0 4px 10px -4px rgba(90,60,55,.5)}
+  .note{text-align:center;color:var(--soft-ink);font-size:14px;margin-top:22px}
+</style>
+</head>
+<body>
+<div class="blobs" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+<div class="sheet">
+  <h1>아이콘 시안</h1>
+  <p class="lead">지금 사이트에는 A가 들어가 있어. 다른 걸로 바꾸고 싶으면 알려 줘.</p>
+  <div class="opts">
+    <div class="opt">
+      <img src="icons/preview-a.png" alt="시안 A">
+      <h2>A · 얼굴</h2>
+      <p>귀가 양옆으로 흘러내리는 얼굴 클로즈업, 분홍 배경</p>
+      <div class="sizes"><img src="icons/preview-a.png" width="60" height="60" style="border-radius:14px" alt=""><img src="icons/preview-a.png" width="32" height="32" style="border-radius:8px" alt=""></div>
+    </div>
+    <div class="opt">
+      <img src="icons/preview-b.png" alt="시안 B">
+      <h2>B · 꾸벅</h2>
+      <p>눈 감고 조는 얼굴, 크림 배경. 피곤할 때 들어오는 곳이라는 느낌</p>
+      <div class="sizes"><img src="icons/preview-b.png" width="60" height="60" style="border-radius:14px" alt=""><img src="icons/preview-b.png" width="32" height="32" style="border-radius:8px" alt=""></div>
+    </div>
+    <div class="opt">
+      <img src="icons/preview-c.png" alt="시안 C">
+      <h2>C · 앉은 토끼</h2>
+      <p>발까지 보이는 전신, 진한 분홍 배경</p>
+      <div class="sizes"><img src="icons/preview-c.png" width="60" height="60" style="border-radius:14px" alt=""><img src="icons/preview-c.png" width="32" height="32" style="border-radius:8px" alt=""></div>
+    </div>
+  </div>
+
+  <div class="phone">
+    <div class="grid">
+      <div class="app"><i></i>사진</div><div class="app"><i></i>메모</div><div class="app"><img src="icons/preview-a.png" alt="">말랑 study</div><div class="app"><i></i>캘린더</div>
+      <div class="app"><i></i>음악</div><div class="app"><img src="icons/preview-b.png" alt="">B</div><div class="app"><i></i>날씨</div><div class="app"><img src="icons/preview-c.png" alt="">C</div>
+    </div>
+  </div>
+  <p class="note">아이폰 홈 화면에 추가: 사파리에서 사이트 열기 → 공유 → 홈 화면에 추가</p>
+</div>
+</body>
+</html>
